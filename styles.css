@@ -1,0 +1,95 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: sans-serif;
+}
+
+/* Fondo blanco y centrado */
+.white-bg {
+  background-color: white;
+}
+
+.centered {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100vh;
+  padding: 20px;
+}
+
+/* Botón estilizado */
+.continue-button {
+  background-color: #00bfff; /* celeste */
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.continue-button:hover {
+  background-color: #009acd;
+}
+
+/* Mensaje de agradecimiento */
+.message {
+  font-size: 24px;
+  color: #333;
+  line-height: 1.4;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+.success-card {
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  padding: 30px 20px;
+  max-width: 400px;
+  width: 90%;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.success-icon {
+  font-size: 48px;
+  color: #28a745;
+  margin-bottom: 20px;
+}
+
+.success-card h1 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.success-card p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.continue-button {
+  background-color: #00bfff;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 100%;
+}
+
+.continue-button:hover {
+  background-color: #009acd;
+}
